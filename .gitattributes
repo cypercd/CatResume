@@ -1,0 +1,19 @@
+# Normalize text files to LF in the repository; checkout as LF on all platforms.
+* text=auto eol=lf
+
+# Explicitly treat common source/docs as text
+*.tex text eol=lf
+*.cls text eol=lf
+*.sty text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+Makefile text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary assets — never convert
+*.pdf binary
+*.png binary
+*.otf binary
+*.ttf binary
+*.ttc binary

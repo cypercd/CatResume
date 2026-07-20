@@ -32,60 +32,74 @@
 \datedsubsection{\textbf{Nanjing University}}{Sep 2023 -- Jun 2027}
 \begin{itemize}
   \item \textbf{Major}: Digital Economy
-  \item \textbf{GPA}: 4.69 / 5.00 (Rank 2/59)
-  \item \textbf{Core Courses}: Deep Learning Platforms and Applications, Calculus, Probability Theory, Partial Differential Equations, Data Structures and Algorithms
-  \item \textbf{Awards}: National Scholarship (top 0.2\%), Su Gaoxin Scholarship (top 1\%), CUMCM National First Prize (top 0.6\%)
+  \item \textbf{GPA}: 4.69 / 5.00 (professional ranking 2/59)
+  \item \textbf{Courses}: Microeconomics (97), Calculus (96), Linear Algebra (95), Probability (99), PDE (UC Berkeley 4.0/4.0)
+  \item \textbf{Awards}: National Scholarship (0.2\%), First Prize of CUMCM (0.2\%), SND Scholarship (1\%), NJU Outstanding Student
 \end{itemize}
 
-\section{Internship Experience}
-\datedsubsection{\textbf{Northeast Securities}, \textit{Financial Engineering Intern (Research Institute)}}{Feb 2025 -- Jun 2025}
+\section{Professional Experience}
+\datedsubsection{\textbf{MengXi Investment}, \textit{Quant Researcher Intern (Deep Learning Model Focused)}}{Mar 2026}
 \begin{itemize}
-  \item Reproduced Guosen Securities' \textit{Robust Stock Selection Strategy}; over the full sample period (2015/5/5--2024/9/3) it outperformed the Dividend Low-Volatility Total Return Index (H20955.CSI) by 5.3\% with a cumulative return of 100.3\%; further improved the original allocation, raising the annualized return by 1.5\%
-  \item Assisted with monthly summaries of dominant factors across twelve style categories (size, beta, volatility, value, liquidity, reversal, technical, profitability, growth, quality, dividend, and consensus expectation), identifying factors with strong backtest performance
-  \item Studied Northeast Securities' report \textit{Factor Models: Theory and Practice}; implemented with pandas a backtesting framework covering daily NAV under transaction costs, excess return, information ratio, maximum drawdown, tracking error, and layered backtests
+  \item Reviewed frontier papers and combined existing factors with tabular \& time-series deep learning methods on China A-share equities; single-model annualized excess Sharpe reached 4.5 in 2024
+  \item \textbf{Loss Optimization}: Conventional prediction losses (e.g.\ IC, MSE) leave a gap with the portfolio objective of maximizing returns and fail to reflect rebalancing effects; applied Sinkhorn \& LINSat differentiable optimization to perform simulated neutralization and stock selection directly in the loss
+  \item \textbf{Factor Neutralization}: Conventional label Debarra may leave nonlinear residuals; pre-grouped factors via Pearson correlation, constrained highly correlated factors with Semi-Permeable Attention, and used MGDA to dynamically weight the main MSE loss against an auxiliary Debarra correlation loss
 \end{itemize}
 
-\datedsubsection{\textbf{Shanghai Hongqiang Taihe Fund Management}, \textit{Quant Research Intern (Model Team)}}{Oct 2025 -- Present}
+\datedsubsection{\textbf{HongQiangTaiHe Fund}, \textit{Quant Researcher Intern (Deep Learning Model Focused)}}{Oct 2025 -- Jan 2026}
 \begin{itemize}
-  \item Independently built an end-to-end model training framework with Python \& PyTorch, covering factor screening and preprocessing, four-fold dataset splitting, model training, result analysis and backtesting; monitored training status and server hardware with wandb, with version control on enterprise GitLab
-  \item Researched a factor-adaptive model: introduced rolling factor statistics (e.g. rolling IC) to build dynamic gating that reweights factors and adapts to different market regimes; improved label return (ret) by 3 bps over the baseline model
-  \item Developed an independent linear-mapping model: binned numerical factors with decision trees and mapped them into a high-dimensional space, addressing learning limitations caused by factor ranges and distributions; injected market information via per-factor independent linear layers, significantly improving deep learning performance on tabular data
+  \item \textbf{ML Infrastructure}: Built a modularized training pipeline in Python/PyTorch encompassing factor preprocessing, 4-fold cross-validation, and backtesting; implemented full-stack monitoring via wandb for experiment tracking and resource utilization, with reproducibility via GitLab workflows
+  \item \textbf{Dynamic Gating Mechanism}: Engineered a factor-adaptive model leveraging rolling statistics (e.g.\ Rolling IC) to dynamically adjust factor weights; adapted to regime shifts and outperformed the baseline return-prediction model by 3 basis points
+  \item \textbf{Tabular Deep Learning}: Innovated an Independent Linear Mapping strategy using decision-tree binning for high-dimensional feature embedding; resolved numerical distribution constraints and, with independent linear layers, significantly improved model convergence and accuracy on tabular datasets
 \end{itemize}
 
-\section{Projects}
-\datedsubsection{\textbf{Paper | LLM Generation-Length Prediction Based on Llama-3}, \textit{First Author}}{Apr 2025 -- Present}
+\datedsubsection{\textbf{Northeast Securities Co., Ltd}, \textit{Financial Engineering Research Group Intern}}{Feb 2025 -- Jun 2025}
 \begin{itemize}
-  \item Designed and trained a BERT-based model combining classification and regression heads with PyTorch, effectively predicting the mean and variance of LLM output token lengths to improve resource allocation efficiency
-  \item Built a unified predictor covering the Llama-3 family (1B/3B/8B), trained on the Castillo dataset with strong generalization on Alpaca (MAE≈160, σ prediction error ≈53)
-  \item Achieved 50.5\% classification accuracy at 200-token granularity and 96.5\% at 1000-token granularity, significantly outperforming prompt-based baselines (3x better MAE, 97\% lower MSE)
+  \item Successfully replicated Guoxin Securities' ``Robust Stock Selection Strategy,'' achieving a total return of 100.3\% over the full sample period (May 5, 2015--September 3, 2024), outperforming the CSI Dividend Low Volatility Total Return Index (H20955.CSI) by 5.3\%; enhanced the original asset allocation ratio, increasing the annualized return by 1.5\%
+  \item Assisted in summarizing monthly dominant factors across twelve major style categories---Size, Beta, Volatility, Value, Liquidity, Reversal, Technical, Profitability, Growth, Quality, Dividend, and Consensus Expectations---identifying factors with relatively stronger annual backtest performance
+  \item Studied Northeast Securities' research report \textit{Factor Model Theory and Practice}; implemented with pandas backtesting metrics including daily net value (accounting for turnover fees), excess return, information ratio, maximum drawdown, and tracking error, and developed a layered backtesting framework
 \end{itemize}
 
-\datedsubsection{\textbf{CUMCM | ``Bench Dragon'' Performance Modeling (National First Prize, top 0.6\%)}, \textit{Team Leader}}{Sep 2024}
+\datedsubsection{\textbf{The Boston Consulting Group}, \textit{Part-Time Assistant}}{Nov 2024 -- Feb 2025}
 \begin{itemize}
-  \item Led the team to complete a well-documented 41-page mathematical modeling paper within only 3 days
-  \item Simplified trajectory tracking of the bench dragon with envelope curves to support collision analysis; simulated the system in Python based on rigid-body mechanics and kinematic velocity propagation, computing collision times and node velocities with precision up to 1e-5
+  \item Engaged in research on intelligent driving systems; collected and analyzed chips, algorithms, and driving-data sources of companies such as Xiaomi and Huawei's intelligent driving division; performed in-depth analysis of chip utilization strategies and assisted the mentor in completing the report
 \end{itemize}
 
-\datedsubsection{\textbf{MCM | Graph-Based Redesign of Baltimore Transportation (Finalist, top 1\%)}, \textit{Team Leader}}{Jan 2025}
+\section{Project Experience}
+\datedsubsection{\textbf{Deep Learning Research | LLM Output Length Prediction based on Llama-3}, \textit{First Author}}{Apr 2025 -- Present}
 \begin{itemize}
-  \item Modeled Baltimore's transportation network with graph theory; quantified highway-induced community segmentation using degree and centrality measures, and predicted traffic-flow changes caused by the collapse of the Francis Scott Key Bridge
-  \item Optimized public transit design with an ant colony algorithm and delivered concrete route additions and removals based on the existing network
+  \item Developed and trained a BERT-based hybrid (classification + regression) model with PyTorch to predict the average token length and variance of LLM outputs, significantly improving resource allocation efficiency
+  \item Built a unified predictor for the Llama-3 series (1B/3B/8B), trained on the Castillo dataset, with strong generalization on the held-out Alpaca test set (MAE ≈ 160, σ error ≈ 53)
+  \item Achieved 50.5\% classification accuracy at 200-token granularity and 96.5\% at 1000-token granularity, significantly outperforming prompt-based baselines (3× reduction in MAE, 97\% decrease in MSE)
 \end{itemize}
 
-\datedsubsection{\textbf{Corporate Finance Research Group | Tsinghua University}, \textit{Research Assistant}}{Sep 2024 -- Feb 2025}
+\datedsubsection{\textbf{The Interdisciplinary Contest in Modeling (ICM) | Finalist}, \textit{Team Lead}}{Jan 2025}
 \begin{itemize}
-  \item Built the project's data foundation by crawling regularly updated confirmation statements of 6{,}000+ companies from gov.uk with a Python crawler, extracting fields with regular expressions and exporting cleaned data to Excel
-  \item Bypassed the anti-crawling mechanism of crowdcube with Python and collected financing data of 1{,}400+ startups to analyze the impact of online financing platforms on investment markets
+  \item Modeled Baltimore's transportation network using graph theory, employing node degree and centrality to qualitatively and quantitatively evaluate highway-induced community segmentation; predicted traffic-flow changes from the collapse of the Francis Scott Key Bridge
+  \item Optimized public transit design with an ant colony algorithm and developed practical bus-route planning proposals based on existing routes, including additions and cancellations
 \end{itemize}
 
-% heading already carries the full information; no role/bullet needed
-\datedsubsection{\textbf{National High School Physics Competition | Jiangsu Provincial First Prize}}{Sep 2022 -- Oct 2022}
-
-\section{Skills \& Interests}
+\datedsubsection{\textbf{Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) | National First Prize}, \textit{Team Leader}}{Sep 2024}
 \begin{itemize}
-  \item \textbf{Programming}: Python (Polars, PyTorch), Java, R, C, Git, Linux, Office
-  \item \textbf{Languages}: TOEFL 110
-  \item \textbf{Interests}: creative writing (director/screenwriter, 2nd NJU Freshman Drama Festival), stand-up comedy, guitar, Texas hold'em
+  \item Led and communicated with teammates to manage the entire project, completing a high-quality 41-page analytical report within three days
+  \item Utilized the envelope method to track the movement of the ``dragon'' fragments; developed a system-wide simulator based on rigid-body mechanics in Python, accurately determining collision time and maximum speed with precision of one in ten thousand
+\end{itemize}
+
+\datedsubsection{\textbf{The Corporate Finance Research Group | Tsinghua University}, \textit{Research Assistant}}{Sep 2024 -- Mar 2025}
+\begin{itemize}
+  \item Developed a Python scraper to collect over 6{,}000 company confirmation statement files regularly updated on gov.uk, extracted fields with regular expressions, cleaned and exported to Excel as the project's data foundation
+  \item Bypassed the anti-crawling mechanism of crowdcube and extracted financing data for over 1{,}400 startups in batches, exported to Excel for further analysis of online financing platforms' market impact
+\end{itemize}
+
+\datedsubsection{\textbf{National High School Physics Competition | First Prize, Jiangsu Division}, \textit{Winner}}{}
+\begin{itemize}
+  \item Participated in the National High School Physics Competition during high school, achieving outstanding results in both theoretical and experimental sections, and was awarded the First Prize in the Jiangsu Division
+\end{itemize}
+
+\section{Interest \& Skills}
+\begin{itemize}
+  \item \textbf{Computer skills}: Python (Polars, PyTorch), R, C, Java, Git, Linux, Office
+  \item \textbf{Language}: TOEFL 110
+  \item \textbf{Hobbies}: Creative Writing (Director \& Playwright, 2nd Freshmen Drama Festival, Nanjing University), Stand-up Comedy, Guitar, Texas Hold'em
 \end{itemize}
 
 \end{document}
