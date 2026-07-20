@@ -1,0 +1,91 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+
+% English resume template.
+% NOTE: must use the [song] option: it maps Latin text to Times New Roman and
+% has no dependency on the Chinese font package (the [kai] option requires
+% \kaishu from zh_CN-Adobefonts_*.sty and will fail without it).
+\documentclass[song]{resume}
+\usepackage{linespacing_fix}
+\usepackage[hidelinks]{hyperref} % clickable email, no visual change
+
+% English-specific typography overrides:
+% - 10pt Times body (standard for English resumes; the 10.5pt used by the
+%   Chinese version is sized for CJK glyphs)
+% - 12pt leading: Latin needs more than solid-set CJK (ascenders/descenders)
+% - slightly narrower side margins to help line reflow
+\makeatletter
+\renewcommand{\resume@bodyfont}{\fontsize{10pt}{12pt}\selectfont}
+\makeatother
+\geometry{left=0.45in, right=0.45in, top=0.38in, bottom=0.35in}
+% slightly tighter bullet rhythm than the CJK version (Latin lines carry
+% their own leading; ~25 bullets x 0.5pt buys back one text line)
+\setlist[itemize]{topsep=1.5pt, itemsep=1.2pt, parsep=0pt, partopsep=0pt, leftmargin=1.4em, labelsep=0.5em}
+
+\begin{document}
+\pagenumbering{gobble} % suppress displaying page number
+
+\name{Cong Ding}
+\contactInfo{(+86) 139-5108-2715}{\href{mailto:231880002@smail.nju.edu.cn}{231880002@smail.nju.edu.cn}}{}{}
+
+\section{Education}
+\datedsubsection{\textbf{Nanjing University}}{Sep 2023 -- Jun 2027}
+\begin{itemize}
+  \item \textbf{Major}: Digital Economy
+  \item \textbf{GPA}: 4.69 / 5.00 (Rank 2/59)
+  \item \textbf{Core Courses}: Deep Learning Platforms and Applications, Calculus, Probability Theory, Partial Differential Equations, Data Structures and Algorithms
+  \item \textbf{Awards}: National Scholarship (top 0.2\%), Su Gaoxin Scholarship (top 1\%), CUMCM National First Prize (top 0.6\%)
+\end{itemize}
+
+\section{Internship Experience}
+\datedsubsection{\textbf{Northeast Securities}, \textit{Financial Engineering Intern (Research Institute)}}{Feb 2025 -- Jun 2025}
+\begin{itemize}
+  \item Reproduced Guosen Securities' \textit{Robust Stock Selection Strategy}; over the full sample period (2015/5/5--2024/9/3) it outperformed the Dividend Low-Volatility Total Return Index (H20955.CSI) by 5.3\% with a cumulative return of 100.3\%; further improved the original allocation, raising the annualized return by 1.5\%
+  \item Assisted with monthly summaries of dominant factors across twelve style categories (size, beta, volatility, value, liquidity, reversal, technical, profitability, growth, quality, dividend, and consensus expectation), identifying factors with strong backtest performance
+  \item Studied Northeast Securities' report \textit{Factor Models: Theory and Practice}; implemented with pandas a backtesting framework covering daily NAV under transaction costs, excess return, information ratio, maximum drawdown, tracking error, and layered backtests
+\end{itemize}
+
+\datedsubsection{\textbf{Shanghai Hongqiang Taihe Fund Management}, \textit{Quant Research Intern (Model Team)}}{Oct 2025 -- Present}
+\begin{itemize}
+  \item Independently built an end-to-end model training framework with Python \& PyTorch, covering factor screening and preprocessing, four-fold dataset splitting, model training, result analysis and backtesting; monitored training status and server hardware with wandb, with version control on enterprise GitLab
+  \item Researched a factor-adaptive model: introduced rolling factor statistics (e.g. rolling IC) to build dynamic gating that reweights factors and adapts to different market regimes; improved label return (ret) by 3 bps over the baseline model
+  \item Developed an independent linear-mapping model: binned numerical factors with decision trees and mapped them into a high-dimensional space, addressing learning limitations caused by factor ranges and distributions; injected market information via per-factor independent linear layers, significantly improving deep learning performance on tabular data
+\end{itemize}
+
+\section{Projects}
+\datedsubsection{\textbf{Paper | LLM Generation-Length Prediction Based on Llama-3}, \textit{First Author}}{Apr 2025 -- Present}
+\begin{itemize}
+  \item Designed and trained a BERT-based model combining classification and regression heads with PyTorch, effectively predicting the mean and variance of LLM output token lengths to improve resource allocation efficiency
+  \item Built a unified predictor covering the Llama-3 family (1B/3B/8B), trained on the Castillo dataset with strong generalization on Alpaca (MAE≈160, σ prediction error ≈53)
+  \item Achieved 50.5\% classification accuracy at 200-token granularity and 96.5\% at 1000-token granularity, significantly outperforming prompt-based baselines (3x better MAE, 97\% lower MSE)
+\end{itemize}
+
+\datedsubsection{\textbf{CUMCM | ``Bench Dragon'' Performance Modeling (National First Prize, top 0.6\%)}, \textit{Team Leader}}{Sep 2024}
+\begin{itemize}
+  \item Led the team to complete a well-documented 41-page mathematical modeling paper within only 3 days
+  \item Simplified trajectory tracking of the bench dragon with envelope curves to support collision analysis; simulated the system in Python based on rigid-body mechanics and kinematic velocity propagation, computing collision times and node velocities with precision up to 1e-5
+\end{itemize}
+
+\datedsubsection{\textbf{MCM | Graph-Based Redesign of Baltimore Transportation (Finalist, top 1\%)}, \textit{Team Leader}}{Jan 2025}
+\begin{itemize}
+  \item Modeled Baltimore's transportation network with graph theory; quantified highway-induced community segmentation using degree and centrality measures, and predicted traffic-flow changes caused by the collapse of the Francis Scott Key Bridge
+  \item Optimized public transit design with an ant colony algorithm and delivered concrete route additions and removals based on the existing network
+\end{itemize}
+
+\datedsubsection{\textbf{Corporate Finance Research Group | Tsinghua University}, \textit{Research Assistant}}{Sep 2024 -- Feb 2025}
+\begin{itemize}
+  \item Built the project's data foundation by crawling regularly updated confirmation statements of 6{,}000+ companies from gov.uk with a Python crawler, extracting fields with regular expressions and exporting cleaned data to Excel
+  \item Bypassed the anti-crawling mechanism of crowdcube with Python and collected financing data of 1{,}400+ startups to analyze the impact of online financing platforms on investment markets
+\end{itemize}
+
+% heading already carries the full information; no role/bullet needed
+\datedsubsection{\textbf{National High School Physics Competition | Jiangsu Provincial First Prize}}{Sep 2022 -- Oct 2022}
+
+\section{Skills \& Interests}
+\begin{itemize}
+  \item \textbf{Programming}: Python (Polars, PyTorch), Java, R, C, Git, Linux, Office
+  \item \textbf{Languages}: TOEFL 110
+  \item \textbf{Interests}: creative writing (director/screenwriter, 2nd NJU Freshman Drama Festival), stand-up comedy, guitar, Texas hold'em
+\end{itemize}
+
+\end{document}

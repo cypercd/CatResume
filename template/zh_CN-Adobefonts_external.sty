@@ -9,18 +9,21 @@
 % vim:ft=tex
 
 \setCJKmainfont[
-Path = fonts/zh_CN-Adobe/,
+% Paths are relative to the language folder (zh_CN/ or en/) where xelatex runs.
+Path = ../fonts/zh_CN-Adobe/,
 BoldFont=AdobeHeitiStd-Regular.otf,
 ItalicFont=AdobeKaitiStd-Regular.otf,
 SmallCapsFont=AdobeHeitiStd-Regular.otf
 ]{AdobeSongStd-Light.otf}
-\setCJKsansfont[Path = fonts/zh_CN-Adobe/]{AdobeHeitiStd-Regular.otf}
-\setCJKmonofont[Path = fonts/zh_CN-Adobe/]{AdobeFangsongStd-Regular.otf}
+\setCJKsansfont[Path = ../fonts/zh_CN-Adobe/]{AdobeHeitiStd-Regular.otf}
+\setCJKmonofont[Path = ../fonts/zh_CN-Adobe/]{AdobeFangsongStd-Regular.otf}
 
-\setCJKfamilyfont{zhsong}[Path = fonts/zh_CN-Adobe/]{AdobeSongStd-Light.otf}
-\setCJKfamilyfont{zhhei}[Path = fonts/zh_CN-Adobe/]{AdobeHeitiStd-Regular.otf}
-\setCJKfamilyfont{zhfs}[Path = fonts/zh_CN-Adobe/]{AdobeFangsongStd-Regular.otf}
-\setCJKfamilyfont{zhkai}[Path = fonts/zh_CN-Adobe/,AutoFakeBold=2.0,ItalicFont=AdobeKaitiStd-Regular.otf,SmallCapsFont=AdobeKaitiStd-Regular.otf]{AdobeKaitiStd-Regular.otf}
+\setCJKfamilyfont{zhsong}[Path = ../fonts/zh_CN-Adobe/]{AdobeSongStd-Light.otf}
+\setCJKfamilyfont{zhhei}[Path = ../fonts/zh_CN-Adobe/]{AdobeHeitiStd-Regular.otf}
+\setCJKfamilyfont{zhfs}[Path = ../fonts/zh_CN-Adobe/]{AdobeFangsongStd-Regular.otf}
+% Use system STKaiti (华文楷体) to match the reference layout; fake bold/slant
+% because the font family only ships a Regular weight.
+\setCJKfamilyfont{zhkai}[AutoFakeBold=2.0,AutoFakeSlant=0.2]{STKaiti}
 
 \newcommand*{\songti}{\CJKfamily{zhsong}} % 宋体
 \newcommand*{\heiti}{\CJKfamily{zhhei}}   % 黑体
