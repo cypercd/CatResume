@@ -25,81 +25,69 @@
 \begin{document}
 \pagenumbering{gobble} % suppress displaying page number
 
-\name{Cong Ding}
-\contactInfo{(+86) 139-5108-2715}{\href{mailto:231880002@smail.nju.edu.cn}{231880002@smail.nju.edu.cn}}{}{}
+\name{Kitty Paws}
+\contactInfo{(+00) 100-0000-0000}{\href{mailto:kitty@example.com}{kitty@example.com}}{}{}
 
 \section{Education}
-\datedsubsection{\textbf{Nanjing University}}{Sep 2023 -- Jun 2027}
+\datedsubsection{\textbf{Mouse-Catching Training School}}{Sep 2023 -- Jun 2027}
 \begin{itemize}
-  \item \textbf{Major}: Digital Economy
-  \item \textbf{GPA}: 4.69 / 5.00 (professional ranking 2/59)
-  \item \textbf{Courses}: Microeconomics (97), Calculus (96), Linear Algebra (95), Probability (99), PDE (UC Berkeley 4.0/4.0)
-  \item \textbf{Awards}: National Scholarship (0.2\%), First Prize of CUMCM (0.2\%), SND Scholarship (1\%), NJU Outstanding Student
+  \item \textbf{Major}: Advanced Mousing
+  \item \textbf{GPA}: 4.90 / 5.00 (class rank 1/9 --- the whole class is nine cats)
+  \item \textbf{Courses}: Silent Stalking (97), Cardboard Topology (96), Laser-Pointer Dynamics (95), Curtain Climbing (99), Bowl-Rim Calculus (4.0/4.0)
+  \item \textbf{Awards}: Golden Mouser (0.1\%), Longest Nap Record Holder, Best Fake-Innocence Prize
 \end{itemize}
 
 \section{Professional Experience}
-\datedsubsection{\textbf{MengXi Investment}, \textit{Quant Researcher Intern (Deep Learning Model Focused)}}{Mar 2026}
+\datedsubsection{\textbf{Neighbor's Living Room}, \textit{Lead Dog-Watching Intern}}{Feb 2025 -- Jun 2025}
 \begin{itemize}
-  \item Reviewed frontier papers and combined existing factors with tabular \& time-series deep learning methods on China A-share equities; single-model annualized excess Sharpe reached 4.5 in 2024
-  \item \textbf{Loss Optimization}: Conventional prediction losses (e.g.\ IC, MSE) leave a gap with the portfolio objective of maximizing returns and fail to reflect rebalancing effects; applied Sinkhorn \& LINSat differentiable optimization to perform simulated neutralization and stock selection directly in the loss
-  \item \textbf{Factor Neutralization}: Conventional label Debarra may leave nonlinear residuals; pre-grouped factors via Pearson correlation, constrained highly correlated factors with Semi-Permeable Attention, and used MGDA to dynamically weight the main MSE loss against an auxiliary Debarra correlation loss
+  \item Supervised a golden retriever three times my size; cut daily ``home demolition'' events from 7 to 2 via stare-downs and occasional hisses
+  \item Built a treat--sit--treat loop so the dog stayed quiet for 40+ minutes during my naps
+  \item Modeled canine attention with yarn-ball trajectories; shipped an internal memo \textit{How Three Meters of Yarn Buys One Hour of Focus}
 \end{itemize}
 
-\datedsubsection{\textbf{HongQiangTaiHe Fund}, \textit{Quant Researcher Intern (Deep Learning Model Focused)}}{Oct 2025 -- Jan 2026}
+\datedsubsection{\textbf{Balcony Observation Post}, \textit{Quant Dog-Watching Researcher (Behavior Focused)}}{Oct 2025 -- Present}
 \begin{itemize}
-  \item \textbf{ML Infrastructure}: Built a modularized training pipeline in Python/PyTorch encompassing factor preprocessing, 4-fold cross-validation, and backtesting; implemented full-stack monitoring via wandb for experiment tracking and resource utilization, with reproducibility via GitLab workflows
-  \item \textbf{Dynamic Gating Mechanism}: Engineered a factor-adaptive model leveraging rolling statistics (e.g.\ Rolling IC) to dynamically adjust factor weights; adapted to regime shifts and outperformed the baseline return-prediction model by 3 basis points
-  \item \textbf{Tabular Deep Learning}: Innovated an Independent Linear Mapping strategy using decision-tree binning for high-dimensional feature embedding; resolved numerical distribution constraints and, with independent linear layers, significantly improved model convergence and accuracy on tabular datasets
-\end{itemize}
-
-\datedsubsection{\textbf{Northeast Securities Co., Ltd}, \textit{Financial Engineering Research Group Intern}}{Feb 2025 -- Jun 2025}
-\begin{itemize}
-  \item Successfully replicated Guoxin Securities' ``Robust Stock Selection Strategy,'' achieving a total return of 100.3\% over the full sample period (May 5, 2015--September 3, 2024), outperforming the CSI Dividend Low Volatility Total Return Index (H20955.CSI) by 5.3\%; enhanced the original asset allocation ratio, increasing the annualized return by 1.5\%
-  \item Assisted in summarizing monthly dominant factors across twelve major style categories---Size, Beta, Volatility, Value, Liquidity, Reversal, Technical, Profitability, Growth, Quality, Dividend, and Consensus Expectations---identifying factors with relatively stronger annual backtest performance
-  \item Studied Northeast Securities' research report \textit{Factor Model Theory and Practice}; implemented with pandas backtesting metrics including daily net value (accounting for turnover fees), excess return, information ratio, maximum drawdown, and tracking error, and developed a layered backtesting framework
-\end{itemize}
-
-\datedsubsection{\textbf{The Boston Consulting Group}, \textit{Part-Time Assistant}}{Nov 2024 -- Feb 2025}
-\begin{itemize}
-  \item Engaged in research on intelligent driving systems; collected and analyzed chips, algorithms, and driving-data sources of companies such as Xiaomi and Huawei's intelligent driving division; performed in-depth analysis of chip utilization strategies and assisted the mentor in completing the report
+  \item Built an emotion-factor library from tail amplitude $\times$ ear angle, covering excited, bored, wants-out, and saw-a-squirrel states
+  \item \textbf{Adaptive Petting Gate}: Used rolling ``head-pat IC'' to reweight soothing actions; beat the baseline ``just shout the name'' strategy by 3\,bps in obedience rate
+  \item \textbf{Tabular Deep Learning}: Binned leash-tension features into high-dim embeddings; improved early warning for ``sudden dash at the delivery person'' scenes
 \end{itemize}
 
 \section{Project Experience}
-\datedsubsection{\textbf{Deep Learning Research | LLM Output Length Prediction based on Llama-3}, \textit{First Author}}{Apr 2025 -- Present}
+\datedsubsection{\textbf{Deep Learning Research | Nap Duration Prediction from Purr Spectra}, \textit{First Author}}{Apr 2025 -- Present}
 \begin{itemize}
-  \item Developed and trained a BERT-based hybrid (classification + regression) model with PyTorch to predict the average token length and variance of LLM outputs, significantly improving resource allocation efficiency
-  \item Built a unified predictor for the Llama-3 series (1B/3B/8B), trained on the Castillo dataset, with strong generalization on the held-out Alpaca test set (MAE ≈ 160, σ error ≈ 53)
-  \item Achieved 50.5\% classification accuracy at 200-token granularity and 96.5\% at 1000-token granularity, significantly outperforming prompt-based baselines (3× reduction in MAE, 97\% decrease in MSE)
+  \item Trained a hybrid (classification + regression) model on cardboard-mic purr audio to predict mean nap length and variance
+  \item Built a unified predictor for short/medium/long naps; sofa hold-out MAE ≈ 3 minutes, far above the ``owner guessing'' baseline
+  \item Hit 51\% accuracy at 5-minute granularity and 96\% at 30-minute granularity, improving human meeting schedules
 \end{itemize}
 
-\datedsubsection{\textbf{The Interdisciplinary Contest in Modeling (ICM) | Finalist}, \textit{Team Lead}}{Jan 2025}
+\datedsubsection{\textbf{International Cat Modeling Contest | Finalist}, \textit{Team Lead}}{Jan 2025}
 \begin{itemize}
-  \item Modeled Baltimore's transportation network using graph theory, employing node degree and centrality to qualitatively and quantitatively evaluate highway-induced community segmentation; predicted traffic-flow changes from the collapse of the Francis Scott Key Bridge
-  \item Optimized public transit design with an ant colony algorithm and developed practical bus-route planning proposals based on existing routes, including additions and cancellations
+  \item Modeled balcony bird-spot networks with graph theory; used degree and centrality to rank which window best suits sparrow stakeouts
+  \item Optimized window-patrol routes with an ant colony algorithm and proposed practical stop additions/cancellations
 \end{itemize}
 
-\datedsubsection{\textbf{Contemporary Undergraduate Mathematical Contest in Modeling (CUMCM) | National First Prize}, \textit{Team Leader}}{Sep 2024}
+\datedsubsection{\textbf{Citywide Cat Modeling Contest | National First Prize}, \textit{Team Leader}}{Sep 2024}
 \begin{itemize}
-  \item Led and communicated with teammates to manage the entire project, completing a high-quality 41-page analytical report within three days
-  \item Utilized the envelope method to track the movement of the ``dragon'' fragments; developed a system-wide simulator based on rigid-body mechanics in Python, accurately determining collision time and maximum speed with precision of one in ten thousand
+  \item Led three teammates to finish a 41-page paper in three days on cardboard-dragon motion across the carpet
+  \item Used envelope methods and rigid-body simulation in Python to time collisions and node speeds to whisker-width precision
 \end{itemize}
 
-\datedsubsection{\textbf{The Corporate Finance Research Group | Tsinghua University}, \textit{Research Assistant}}{Sep 2024 -- Mar 2025}
+\datedsubsection{\textbf{The Tuna Finance Research Group | Cat Tree University}, \textit{Research Assistant}}{Sep 2024 -- Mar 2025}
 \begin{itemize}
-  \item Developed a Python scraper to collect over 6{,}000 company confirmation statement files regularly updated on gov.uk, extracted fields with regular expressions, cleaned and exported to Excel as the project's data foundation
-  \item Bypassed the anti-crawling mechanism of crowdcube and extracted financing data for over 1{,}400 startups in batches, exported to Excel for further analysis of online financing platforms' market impact
+  \item Scraped 6{,}000+ flavor ratings from Can Review sites, extracted ingredient fields with regex, cleaned and exported for humans
+  \item Bypassed auto-feeder anti-crawl rules and batch-extracted 1{,}400+ refill logs to study late-night meow impact
 \end{itemize}
 
-\datedsubsection{\textbf{National High School Physics Competition | First Prize, Jiangsu Division}, \textit{Winner}}{}
+\datedsubsection{\textbf{Citywide Kitten Physics Competition | First Prize, District Division}, \textit{Winner}}{}
 \begin{itemize}
-  \item Participated in the National High School Physics Competition during high school, achieving outstanding results in both theoretical and experimental sections, and was awarded the First Prize in the Jiangsu Division
+  \item Competed in theory and experiment tracks (fridge-top free fall; momentum via knocked-over cups); awarded First Prize in the district division
 \end{itemize}
 
 \section{Interest \& Skills}
 \begin{itemize}
-  \item \textbf{Computer skills}: Python (Polars, PyTorch), R, C, Java, Git, Linux, Office
-  \item \textbf{Language}: TOEFL 110
-  \item \textbf{Hobbies}: Creative Writing (Director \& Playwright, 2nd Freshmen Drama Festival, Nanjing University), Stand-up Comedy, Guitar, Texas Hold'em
+  \item \textbf{Computer skills}: Python (Polars, PyTorch), Paw-print ID, Git, Linux, Office, advanced can-opener ops
+  \item \textbf{Language}: Fluent Meow; Human-language TOCFL (pretends to understand ``dinner'')
+  \item \textbf{Hobbies}: Cardboard Theatre (Director \& Playwright), Midnight Parkour, Guitar (string stepping), Texas Hold'em (cat-treat stakes)
 \end{itemize}
 
 \end{document}

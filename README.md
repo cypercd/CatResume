@@ -1,6 +1,10 @@
-# 丁聪的简历
+# Resume Template (Demo)
 
-个人简历 LaTeX 源码，中英双语，版式对齐 `example/` 中的参考底板。模板基于 [hijiangtao/resume](https://github.com/hijiangtao/resume) 深度定制。
+公开可参考的双语 LaTeX 简历模板。仓库中的简历内容为**虚构示例**（主人公是一只小猫：就读捕鼠培训班，工作是看管狗狗），仅用于展示版式与用法，不含真实个人信息。
+
+模板基于 [hijiangtao/resume](https://github.com/hijiangtao/resume) 深度定制，版式对齐 `example/` 中的参考底板。
+
+> 若你 fork 自用：请把 `zh_CN/resume.tex` 与 `en/resume.tex` 换成你自己的内容后重新编译。
 
 ## 项目结构
 
